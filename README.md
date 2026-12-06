@@ -128,6 +128,8 @@ Difference:
 
   Java typically uses a Runnable Object Whose run() method is executed by a Thread.
 
+---------------------------------------------------------------------------------------------------
+
 2.) Object-Oriented Design
 
   C++ --> Functions can be used directly as thread tasks.
@@ -138,6 +140,8 @@ Difference:
 
   Java's threading model is more explicitly object-oriented.
 
+-------------------------------------------------------------------------------------------------------
+
 3.) Exception Handling
 
   C++ --> join() does not require exception handling.
@@ -147,6 +151,8 @@ Difference:
 Difference:
 
   Java requires handling thread interruption, which improves reliability and encourages defensive programming.
+
+--------------------------------------------------------------------------------------------------------------------
 
 4.) Memory Management
 
@@ -166,6 +172,8 @@ Difference:
 
   Java removes many memory-management vulnerabilities that exist in C++
 
+------------------------------------------------------------------------------------------------------------------
+
 5.) Security considerations
 
   C++ --> Pointer misuse, Buffer Overflows, Manual memory management errors
@@ -175,6 +183,8 @@ Difference:
 Difference:
 
   Java protects against many low-level memory issues but still requires careful thread and access management.
+
+-------------------------------------------------------------------------------------------------------------------------
 
 6.) Concurrency Outcome
 
